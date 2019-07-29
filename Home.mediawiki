@@ -1,0 +1,65 @@
+Welcome to the d3 wiki!
+h1. defaultTitle defaultDescription
+
+*Version:* 0.1
+
+----
+
+{toc:printable=true|style=square|minLevel=2|maxLevel=3|type=list|outline=false|include=.*}
+
+h2. Endpoints
+
+    h3. apiAccountLoginPost
+    {status:colour=Yellow|title=post|subtle=false}
+    {code}
+    post /api/account/login/
+    {code}
+    *Summary:* 
+    *Description:* 
+
+
+    h4. Parameters
+
+        h5. Body Parameter
+        ||Name||Description||Required||Default||Pattern||
+        |body | |(x) | |  |
+
+
+
+
+
+
+
+    h4. Responses
+        *Status Code:* 200
+        *Message:*     Definition generated from Swagger Inspector
+        {code:title=Response Type}
+Model1
+        {code}
+        See [#models]
+
+
+
+        {code:title=Response Schema |collapse=true}
+{
+  "description" : "Definition generated from Swagger Inspector",
+  "schema" : {
+    "$ref" : "#/definitions/Model1"
+  }
+}
+        {code}
+    ----
+
+h2. Models
+
+        h3. Model0
+        ||Field Name||Required||Type||Description||
+         |username | |String | |
+ |password | |String | |
+        h3. Model1
+        ||Field Name||Required||Type||Description||
+         |status_code | |Integer | |
+ |message | |String | |
+ |message_en | |String | |
+ |data | |String | |
+
